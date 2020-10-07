@@ -1,8 +1,9 @@
 Welcome to the kw_condition wiki!
 
 # Current status
-* 사용자 매뉴얼 위키 작성 
-* 직접 소스 수정 없이 매수 여부 판단 할 수 있도록 GUI 추가 필요
+1. 직접 소스 수정 없이 매수 여부 판단 할 수 있도록 GUI 추가 필요
+1. 사용자 매뉴얼 위키 작성 
+
 
 # Features
 * 조건검색식을 통해 검색된 종목의 매수 여부 판단하여 최종 매수 수행
